@@ -5,3 +5,8 @@
 /bin/
 /out/
 /target/
+# Fichiers IDE
+*.iml
+.classpath
+.project
+/.ide
